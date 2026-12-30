@@ -3,7 +3,6 @@ import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 
 import '../../app/data_controllers.dart';
-import '../../core/constants/app_constants.dart';
 import '../../data/models/banner_item.dart';
 import '../../l10n/app_localizations.dart';
 import '../../shared/widgets/status_views.dart';
@@ -19,12 +18,9 @@ class HomeScreen extends ConsumerStatefulWidget {
 }
 
 class _HomeScreenState extends ConsumerState<HomeScreen> {
-  String _selectedCategory = AppConstants.categories.first.viLabel;
-
   @override
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
-    final allLabel = AppConstants.categories.first.viLabel;
     final storiesAsync = ref.watch(storiesProvider);
     return Scaffold(
       appBar: AppBar(title: Text(l10n.appName)),
@@ -38,10 +34,7 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
           final validBanners = banners
               .where((b) => b.storyTitle.isNotEmpty && storyTitles.contains(b.storyTitle))
               .toList();
-          final filtered = _selectedCategory == allLabel
-              ? stories
-              : stories.where((s) => s.category == _selectedCategory).toList();
-          final newest = [...filtered]..sort((a, b) => b.createdAt.compareTo(a.createdAt));
+          final newest = [...stories]..sort((a, b) => b.createdAt.compareTo(a.createdAt));
           return ListView(
             padding: const EdgeInsets.only(bottom: 24),
             children: [
@@ -51,6 +44,7 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
                     context.push('/story/${Uri.encodeComponent(banner.storyTitle)}'),
               ),
               const SizedBox(height: 12),
+              // Category filter (temporarily disabled).
               // _CategoryFilter(
               //   selected: _selectedCategory,
               //   onSelected: (value) => setState(() => _selectedCategory = value),

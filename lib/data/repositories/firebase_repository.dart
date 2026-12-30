@@ -13,7 +13,7 @@ import '../models/story.dart';
 import '../models/favorite.dart';
 
 /// Repository backed by Firebase Auth + Realtime Database (keeps the same
-/// data structure as the original Android app).
+/// data structure as the original app).
 ///
 /// Requires Firebase configuration before use
 /// (see README: set `AppConfig.useFirebase = true` and run `flutterfire configure`).

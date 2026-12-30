@@ -1,5 +1,5 @@
 name: doctruyen_flutter
-description: "Đọc Truyện - app đọc truyện chuyển từ Android (Java + Firebase) sang Flutter, kiến trúc sạch (Clean Architecture + Riverpod)."
+description: "Đọc Truyện - online story reading app built with Flutter."
 publish_to: 'none'
 version: 1.0.0+1
 
