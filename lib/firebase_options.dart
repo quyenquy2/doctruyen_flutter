@@ -23,10 +23,7 @@ class DefaultFirebaseOptions {
       case TargetPlatform.android:
         return android;
       case TargetPlatform.iOS:
-        throw UnsupportedError(
-          'DefaultFirebaseOptions have not been configured for ios - '
-          'you can reconfigure this by running the FlutterFire CLI again.',
-        );
+        return ios;
       case TargetPlatform.macOS:
         throw UnsupportedError(
           'DefaultFirebaseOptions have not been configured for macos - '
@@ -67,5 +64,14 @@ class DefaultFirebaseOptions {
     projectId: 'doctruyenflutter',
     databaseURL: 'https://doctruyenflutter-default-rtdb.asia-southeast1.firebasedatabase.app',
     storageBucket: 'doctruyenflutter.firebasestorage.app',
+  );
+  static const FirebaseOptions ios = FirebaseOptions(
+    apiKey: 'AIzaSyA33XUAkkRpqBJYwDNC2SSh8md98iuievQ',
+    appId: '1:868358864543:ios:1e2870df809dbb801d2caa',
+    messagingSenderId: '868358864543',
+    projectId: 'doctruyenflutter',
+    databaseURL: 'https://doctruyenflutter-default-rtdb.asia-southeast1.firebasedatabase.app',
+    storageBucket: 'doctruyenflutter.firebasestorage.app',
+    iosBundleId: 'com.doctruyen.doctruyenFlutter',
   );
 }
