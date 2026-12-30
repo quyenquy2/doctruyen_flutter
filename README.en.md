@@ -51,13 +51,6 @@ flutter pub get
 flutter run -d chrome        # or pick a device in Android Studio
 ```
 
-**Demo accounts:**
-
-| Role | Email | Password |
-|---|---|---|
-| Admin | `admin@doctruyen.vn` | `admin123` |
-| User | `quyen@doctruyen.vn` | `123456` |
-
 ### Firebase mode
 
 1. Create a Firebase project at https://console.firebase.google.com

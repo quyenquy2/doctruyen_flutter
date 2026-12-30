@@ -51,13 +51,6 @@ flutter pub get
 flutter run -d chrome        # hoặc chọn thiết bị trong Android Studio
 ```
 
-**Tài khoản demo:**
-
-| Vai trò | Email | Mật khẩu |
-|---|---|---|
-| Admin | `admin@doctruyen.vn` | `admin123` |
-| Người dùng | `quyen@doctruyen.vn` | `123456` |
-
 ### Chế độ Firebase
 
 1. Tạo Firebase project tại https://console.firebase.google.com
