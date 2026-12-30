@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "868358864543",
+    "firebase_url": "https://doctruyenflutter-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "doctruyenflutter",
+    "storage_bucket": "doctruyenflutter.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:868358864543:android:98cb8789fa52360f1d2caa",
+        "android_client_info": {
+          "package_name": "com.doctruyen.doctruyen_flutter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBs8u8blvi1guD6yx2KxmnbSr0AXpoAeyU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
